@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Якщо ви використовуєте ці матеріали, цитуйте їх так."
 type: dataset
 title: "Матеріали до дисертації «Методи і технології прийняття рішень в сфері кібербезпеки на основі генеративного штучного інтелекту»"
-version: 1.0.0
-date-released: 2026-11-07
+version: 1.0.1
+date-released: 2026-12-05
 license: CC-BY-4.0
 repository-code: "https://github.com/i-svoboda/dissertation-supplement"
 authors:

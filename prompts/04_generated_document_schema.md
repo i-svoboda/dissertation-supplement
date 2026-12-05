@@ -2,7 +2,7 @@
 
 Кожен згенерований JSON-документ перевіряється за JSON-схемою (JSON Schema, draft 2020-12). JSON-документ, що не відповідає схемі, відхиляється автоматично. Основні поля схеми такі:
 
-– `case_id`, `run_id`, `role_id`, `role_label`, `primary_dimension` – ідентифікатори прикладу, запуску, ролі агента й аспекту опису організації (один із шести аспектів В.3);
+– `case_id`, `run_id`, `role_id`, `role_label`, `primary_dimension` – ідентифікатори прикладу, запуску, ролі агента й аспекту опису організації (один із шести аспектів матеріалу 3);
 
 – `object_nodes` (щонайменше 4) – вершини ієрархії об'єктів з полями `id`, `label`, `node_type` (`state_root`, `domain`, `object`, `interface`, `dependency`, `resource`), `object_class` (11 класів: `organization` – організація (корінь), `domain_container` – домен, `person_role` – роль персоналу, `identity` – обліковий запис, `service` – сервіс, `system` – система, `interface` – інтерфейс, `communication_channel` – канал зв'язку, `power_resource` – ресурс живлення, `external_relationship` – зовнішні відносини, `response_resource` – ресурс реагування), `domain` і `initial_attributes` з обов'язковими атрибутами `availability`, `trust`, `connectivity`;
 
